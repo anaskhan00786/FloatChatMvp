@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Research Gallery - OceanChat AI</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Foceanchat8015back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <nav class="bg-white/95 backdrop-blur-sm border-b border-primary-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-8 w-8 text-primary" viewBox="0 0 32 32" fill="currentColor">
+                            <path d="M16 2C8.268 2 2 8.268 2 16s6.268 14 14 14 14-6.268 14-14S23.732 2 16 2zm0 4c1.105 0 2 .895 2 2s-.895 2-2 2-2-.895-2-2 .895-2 2-2zm-6 8c1.105 0 2 .895 2 2s-.895 2-2 2-2-.895-2-2 .895-2 2-2zm12 0c1.105 0 2 .895 2 2s-.895 2-2 2-2-.895-2-2 .895-2 2-2zm-6 8c1.105 0 2 .895 2 2s-.895 2-2 2-2-.895-2-2 .895-2 2-2z"/>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <h1 class="text-xl font-bold text-primary">OceanChat AI</h1>
+                    </div>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="platform_dashboard.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm font-medium scientific-transition">Platform</a>
+                        <a href="ai_chat_interface.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm font-medium scientific-transition">AI Chat</a>
+                        <a href="data_explorer.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm font-medium scientific-transition">Data Explorer</a>
+                        <a href="visualization_studio.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm font-medium scientific-transition">Visualizations</a>
+                        <a href="research_gallery.html" class="text-primary bg-primary-50 px-3 py-2 rounded-md text-sm font-medium">Research</a>
+                        <a href="api_documentation.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm font-medium scientific-transition">API</a>
+                        <a href="support_center.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm font-medium scientific-transition">Support</a>
+                        <a href="about.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm font-medium scientific-transition">About</a>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="platform_dashboard.html" class="text-primary hover:text-primary-800 px-3 py-2 rounded-md text-sm font-medium scientific-transition">Sign In</a>
+                    <a href="ai_chat_interface.html" class="bg-primary hover:bg-primary-800 text-white px-4 py-2 rounded-md text-sm font-medium scientific-transition">Try Demo</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button class="text-text-secondary hover:text-primary p-2">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative py-20 bg-primary text-white overflow-hidden">
+        <div class="absolute inset-0 ocean-gradient opacity-90"></div>
+        <div class="absolute inset-0">
+            <div class="absolute top-20 left-10 w-3 h-3 bg-accent rounded-full animate-pulse-soft"></div>
+            <div class="absolute top-40 right-20 w-2 h-2 bg-secondary-300 rounded-full animate-pulse-soft" style="animation-delay: 0.5s;"></div>
+            <div class="absolute bottom-40 left-20 w-4 h-4 bg-accent-300 rounded-full animate-pulse-soft" style="animation-delay: 1s;"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6">Research Gallery</h1>
+            <p class="text-xl md:text-2xl text-primary-100 mb-8 max-w-4xl mx-auto">
+                Discover breakthrough research, real-world applications, and community discoveries powered by OceanChat AI
+            </p>
+            
+            <!-- Impact Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-accent mb-2">127</div>
+                    <div class="text-sm text-primary-100">Published Papers</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-accent mb-2">45</div>
+                    <div class="text-sm text-primary-100">Research Institutions</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-accent mb-2">23</div>
+                    <div class="text-sm text-primary-100">Policy Decisions</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-accent mb-2">1,200+</div>
+                    <div class="text-sm text-primary-100">Active Researchers</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="py-8 bg-white border-b border-primary-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row gap-4 items-center justify-between">
+                <!-- Search -->
+                <div class="flex-1 max-w-md">
+                    <div class="relative">
+                        <input type="text" placeholder="Search research..." class="w-full pl-10 pr-4 py-2 border border-primary-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent" />
+                        <svg class="absolute left-3 top-2.5 h-5 w-5 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Filters -->
+                <div class="flex flex-wrap gap-4">
+                    <select class="px-4 py-2 border border-primary-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500">
+                        <option>All Categories</option>
+                        <option>Climate Research</option>
+                        <option>Ocean Currents</option>
+                        <option>Marine Biology</option>
+                        <option>Policy Studies</option>
+                    </select>
+                    <select class="px-4 py-2 border border-primary-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500">
+                        <option>All Regions</option>
+                        <option>Atlantic Ocean</option>
+                        <option>Pacific Ocean</option>
+                        <option>Arctic Ocean</option>
+                        <option>Indian Ocean</option>
+                    </select>
+                    <select class="px-4 py-2 border border-primary-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500">
+                        <option>All Time</option>
+                        <option>2024</option>
+                        <option>2023</option>
+                        <option>2022</option>
+                        <option>2021</option>
+                    </select>
+                    <button class="px-4 py-2 text-primary hover:text-primary-800 scientific-transition">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Research Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary mb-4">Featured Research</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Peer-reviewed publications that utilized OceanChat AI data and methodology
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Featured Study 1 -->
+                <div class="bg-white rounded-xl shadow-medium overflow-hidden hover:shadow-large scientific-transition">
+                    <div class="aspect-video bg-primary-50 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Gulf Stream Temperature Analysis" class="w-full h-full object-cover" onerror="this.src='https://images.pexels.com/photos/1001682/pexels-photo-1001682.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-accent text-white px-3 py-1 rounded-full text-sm font-medium">Featured</span>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-primary-100 text-primary px-3 py-1 rounded-full text-sm font-medium mr-3">Climate Research</span>
+                            <span class="text-text-secondary text-sm">Nature Climate Change • Dec 2024</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-4">Gulf Stream Weakening: AI-Detected Early Warning Signals</h3>
+                        <p class="text-text-secondary mb-6">
+                            Using OceanChat AI's pattern detection algorithms, researchers identified subtle temperature and salinity changes that preceded Gulf Stream slowdown events by 18 months, enabling unprecedented climate prediction accuracy.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Dr. Sarah Chen" class="w-10 h-10 rounded-full object-cover" onerror="this.src='https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1'; this.onerror=null;" />
+                                <div>
+                                    <div class="font-semibold text-primary">Dr. Sarah Chen</div>
+                                    <div class="text-sm text-text-secondary">NOAA Climate Center</div>
+                                </div>
+                            </div>
+                            <div class="flex space-x-2">
+                                <a href="javascript:void(0)" class="bg-primary text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-primary-800 scientific-transition">View Paper</a>
+                                <button class="text-primary hover:text-primary-800 p-2 scientific-transition">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.367 2.684 3 3 0 00-5.367-2.684z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured Study 2 -->
+                <div class="bg-white rounded-xl shadow-medium overflow-hidden hover:shadow-large scientific-transition">
+                    <div class="aspect-video bg-secondary-50 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Arctic Ocean Research" class="w-full h-full object-cover" onerror="this.src='https://images.pixabay.com/photos/1001682/pexels-photo-1001682.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-secondary text-white px-3 py-1 rounded-full text-sm font-medium">Breakthrough</span>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center mb-4">
+                            <span class="bg-secondary-100 text-secondary px-3 py-1 rounded-full text-sm font-medium mr-3">Arctic Studies</span>
+                            <span class="text-text-secondary text-sm">Science • Nov 2024</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-4">Arctic Freshwater Pathways Revealed Through AI Analysis</h3>
+                        <p class="text-text-secondary mb-6">
+                            Multi-institutional collaboration using OceanChat AI discovered previously unknown freshwater circulation patterns in the Arctic Ocean, revolutionizing our understanding of polar climate dynamics.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Prof. Michael Rodriguez" class="w-10 h-10 rounded-full object-cover" onerror="this.src='https://images.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1280.jpg'; this.onerror=null;" />
+                                <div>
+                                    <div class="font-semibold text-primary">Prof. Michael Rodriguez</div>
+                                    <div class="text-sm text-text-secondary">Scripps Institution</div>
+                                </div>
+                            </div>
+                            <div class="flex space-x-2">
+                                <a href="javascript:void(0)" class="bg-secondary text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-secondary-700 scientific-transition">View Paper</a>
+                                <button class="text-secondary hover:text-secondary-700 p-2 scientific-transition">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.367 2.684 3 3 0 00-5.367-2.684z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary mb-4">Real-World Applications</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Discover how OceanChat AI drives breakthrough discoveries across research, policy, and education
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Research Breakthrough -->
+                <div class="bg-surface rounded-xl p-8 hover:bg-white hover:shadow-medium scientific-transition">
+                    <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364-.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-4">Research Breakthrough</h3>
+                    <p class="text-text-secondary mb-6">
+                        Woods Hole researchers discovered new deep-water formation mechanisms in the Labrador Sea using AI-powered pattern recognition, leading to 3 Nature publications.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Time Saved</span>
+                            <span class="font-semibold text-success">89%</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Publications</span>
+                            <span class="font-semibold text-primary">3</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Citations</span>
+                            <span class="font-semibold text-accent">247</span>
+                        </div>
+                    </div>
+                    <a href="javascript:void(0)" class="inline-flex items-center text-accent hover:text-accent-700 font-medium mt-4 scientific-transition">
+                        Read Case Study
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Policy Impact -->
+                <div class="bg-surface rounded-xl p-8 hover:bg-white hover:shadow-medium scientific-transition">
+                    <div class="w-12 h-12 bg-secondary-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-4">Policy Decision</h3>
+                    <p class="text-text-secondary mb-6">
+                        EU Marine Strategy Framework Directive updated based on Mediterranean Sea health assessments generated through OceanChat AI analysis of ARGO data.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Countries Affected</span>
+                            <span class="font-semibold text-success">23</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Budget Impact</span>
+                            <span class="font-semibold text-primary">€2.1B</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Implementation</span>
+                            <span class="font-semibold text-accent">2025</span>
+                        </div>
+                    </div>
+                    <a href="javascript:void(0)" class="inline-flex items-center text-secondary hover:text-secondary-700 font-medium mt-4 scientific-transition">
+                        Read Case Study
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Educational Application -->
+                <div class="bg-surface rounded-xl p-8 hover:bg-white hover:shadow-medium scientific-transition">
+                    <div class="w-12 h-12 bg-success-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-4">Educational Innovation</h3>
+                    <p class="text-text-secondary mb-6">
+                        MIT's oceanography curriculum transformed using OceanChat AI, enabling students to explore real data through natural language queries and interactive visualizations.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Students Reached</span>
+                            <span class="font-semibold text-success">2,400</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Course Satisfaction</span>
+                            <span class="font-semibold text-primary">94%</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Learning Efficiency</span>
+                            <span class="font-semibold text-accent">+67%</span>
+                        </div>
+                    </div>
+                    <a href="javascript:void(0)" class="inline-flex items-center text-success hover:text-success-700 font-medium mt-4 scientific-transition">
+                        Read Case Study
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Discoveries Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary mb-4">Community Discoveries</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Fascinating patterns and insights discovered by our global community of ocean researchers
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Discovery 1 -->
+                <div class="bg-white rounded-xl shadow-soft overflow-hidden hover:shadow-medium scientific-transition">
+                    <div class="aspect-video bg-gradient-to-br from-primary-100 to-secondary-100 relative">
+                        <img src="https://images.unsplash.com/photo-1583212292454-1fe6229603b7?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Ocean Current Discovery" class="w-full h-full object-cover" onerror="this.src='https://images.pexels.com/photos/1001682/pexels-photo-1001682.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1'; this.onerror=null;" />
+                        <div class="absolute top-3 right-3">
+                            <span class="bg-accent text-white px-2 py-1 rounded text-xs font-medium">New</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Dr. Emily Watson" class="w-8 h-8 rounded-full object-cover mr-3" onerror="this.src='https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1'; this.onerror=null;" />
+                            <div>
+                                <div class="font-medium text-primary text-sm">Dr. Emily Watson</div>
+                                <div class="text-xs text-text-secondary">University of Hawaii</div>
+                            </div>
+                        </div>
+                        <h3 class="font-semibold text-primary mb-2">Unexpected Pacific Eddy Behavior</h3>
+                        <p class="text-sm text-text-secondary mb-4">
+                            Discovered unusual mesoscale eddy formation patterns near Hawaii using AI-assisted temperature profile analysis.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4 text-xs text-text-secondary">
+                                <span>47 likes</span>
+                                <span>12 shares</span>
+                            </div>
+                            <button class="text-primary hover:text-primary-800 scientific-transition">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Discovery 2 -->
+                <div class="bg-white rounded-xl shadow-soft overflow-hidden hover:shadow-medium scientific-transition">
+                    <div class="aspect-video bg-gradient-to-br from-secondary-100 to-accent-100 relative">
+                        <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Salinity Pattern Discovery" class="w-full h-full object-cover" onerror="this.src='https://images.pixabay.com/photos/1001682/pexels-photo-1001682.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1'; this.onerror=null;" />
+                        <div class="absolute top-3 right-3">
+                            <span class="bg-secondary text-white px-2 py-1 rounded text-xs font-medium">Trending</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Dr. James Liu" class="w-8 h-8 rounded-full object-cover mr-3" onerror="this.src='https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1'; this.onerror=null;" />
+                            <div>
+                                <div class="font-medium text-primary text-sm">Dr. James Liu</div>
+                                <div class="text-xs text-text-secondary">Stanford Marine Lab</div>
+                            </div>
+                        </div>
+                        <h3 class="font-semibold text-primary mb-2">Seasonal Salinity Anomalies</h3>
+                        <p class="text-sm text-text-secondary mb-4">
+                            Identified recurring salinity patterns in the California Current that correlate with El Niño cycles.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4 text-xs text-text-secondary">
+                                <span>89 likes</span>
+                                <span>23 shares</span>
+                            </div>
+                            <button class="text-primary hover:text-primary-800 scientific-transition">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Discovery 3 -->
+                <div class="bg-white rounded-xl shadow-soft overflow-hidden hover:shadow-medium scientific-transition">
+                    <div class="aspect-video bg-gradient-to-br from-accent-100 to-success-100 relative">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Deep Water Analysis" class="w-full h-full object-cover" onerror="this.src='https://images.pixabay.com/photos/1001682/pexels-photo-1001682.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1'; this.onerror=null;" />
+                        <div class="absolute top-3 right-3">
+                            <span class="bg-success text-white px-2 py-1 rounded text-xs font-medium">Validated</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Dr. Maria Santos" class="w-8 h-8 rounded-full object-cover mr-3" onerror="this.src='https://images.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1280.jpg'; this.onerror=null;" />
+                            <div>
+                                <div class="font-medium text-primary text-sm">Dr. Maria Santos</div>
+                                <div class="text-xs text-text-secondary">GEOMAR Kiel</div>
+                            </div>
+                        </div>
+                        <h3 class="font-semibold text-primary mb-2">Deep Water Mass Changes</h3>
+                        <p class="text-sm text-text-secondary mb-4">
+                            Tracked subtle changes in Antarctic Bottom Water properties using multi-year ARGO float data analysis.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4 text-xs text-text-secondary">
+                                <span>156 likes</span>
+                                <span>34 shares</span>
+                            </div>
+                            <button class="text-primary hover:text-primary-800 scientific-transition">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View More Button -->
+            <div class="text-center mt-12">
+                <a href="javascript:void(0)" class="inline-flex items-center bg-primary hover:bg-primary-800 text-white px-8 py-4 rounded-lg font-semibold scientific-transition shadow-medium">
+                    Explore More Discoveries
+                    <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scientific Impact Metrics -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary mb-4">Scientific Impact</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Measuring the real-world impact of OceanChat AI on ocean science and policy
+                </p>
+            </div>
+
+            <!-- Impact Dashboard -->
+            <div class="bg-surface rounded-xl p-8 mb-12">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-primary mb-2">2,847</div>
+                        <div class="text-sm text-text-secondary mb-1">Total Citations</div>
+                        <div class="text-xs text-success">+23% this year</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-secondary mb-2">89</div>
+                        <div class="text-sm text-text-secondary mb-1">Collaborations</div>
+                        <div class="text-xs text-success">+15% this year</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-accent mb-2">23</div>
+                        <div class="text-sm text-text-secondary mb-1">Policy Decisions</div>
+                        <div class="text-xs text-success">+8 this year</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-success mb-2">45</div>
+                        <div class="text-sm text-text-secondary mb-1">Institutions</div>
+                        <div class="text-xs text-success">+12 this year</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Publications -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-6">Recent Publications</h3>
+                    <div class="space-y-4">
+                        <div class="border-l-4 border-accent pl-4">
+                            <div class="font-semibold text-primary">Ocean Dynamics</div>
+                            <div class="text-sm text-text-secondary">"AI-Enhanced Detection of Mesoscale Ocean Features"</div>
+                            <div class="text-xs text-text-secondary mt-1">Dec 2024 • 47 citations</div>
+                        </div>
+                        <div class="border-l-4 border-secondary pl-4">
+                            <div class="font-semibold text-primary">Climate Dynamics</div>
+                            <div class="text-sm text-text-secondary">"Machine Learning Approaches to Ocean-Climate Interactions"</div>
+                            <div class="text-xs text-text-secondary mt-1">Nov 2024 • 32 citations</div>
+                        </div>
+                        <div class="border-l-4 border-success pl-4">
+                            <div class="font-semibold text-primary">Marine Policy</div>
+                            <div class="text-sm text-text-secondary">"Data-Driven Ocean Conservation Strategies"</div>
+                            <div class="text-xs text-text-secondary mt-1">Oct 2024 • 28 citations</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-6">Institutional Partners</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-surface rounded-lg p-4 text-center">
+                            <div class="font-semibold text-primary mb-1">NOAA</div>
+                            <div class="text-xs text-text-secondary">23 publications</div>
+                        </div>
+                        <div class="bg-surface rounded-lg p-4 text-center">
+                            <div class="font-semibold text-primary mb-1">Scripps</div>
+                            <div class="text-xs text-text-secondary">18 publications</div>
+                        </div>
+                        <div class="bg-surface rounded-lg p-4 text-center">
+                            <div class="font-semibold text-primary mb-1">WHOI</div>
+                            <div class="text-xs text-text-secondary">15 publications</div>
+                        </div>
+                        <div class="bg-surface rounded-lg p-4 text-center">
+                            <div class="font-semibold text-primary mb-1">MIT</div>
+                            <div class="text-xs text-text-secondary">12 publications</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-6">Ready to Make Your Mark on Ocean Science?</h2>
+            <p class="text-xl text-primary-100 mb-8 max-w-3xl mx-auto">
+                Join the global community of researchers using OceanChat AI to unlock ocean insights and drive scientific breakthroughs.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="ai_chat_interface.html" class="bg-accent hover:bg-accent-700 text-white px-8 py-4 rounded-lg text-lg font-semibold scientific-transition shadow-large">
+                    Start Your Research
+                </a>
+                <a href="platform_dashboard.html" class="bg-white/20 hover:bg-white/30 text-white border border-white/30 px-8 py-4 rounded-lg text-lg font-semibold scientific-transition backdrop-blur-sm">
+                    View Platform
+                </a>
+                <a href="data_catalog.html" class="text-primary-100 hover:text-white px-4 py-2 text-lg font-medium scientific-transition">
+                    Browse Data Catalog →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <svg class="h-8 w-8 text-accent mr-3" viewBox="0 0 32 32" fill="currentColor">
+                            <path d="M16 2C8.268 2 2 8.268 2 16s6.268 14 14 14 14-6.268 14-14S23.732 2 16 2zm0 4c1.105 0 2 .895 2 2s-.895 2-2 2-2-.895-2-2 .895-2 2-2zm-6 8c1.105 0 2 .895 2 2s-.895 2-2 2-2-.895-2-2 .895-2 2-2zm12 0c1.105 0 2 .895 2 2s-.895 2-2 2-2-.895-2-2 .895-2 2-2zm-6 8c1.105 0 2 .895 2 2s-.895 2-2 2-2-.895-2-2 .895-2 2-2z"/>
+                        </svg>
+                        <h3 class="text-xl font-bold">OceanChat AI</h3>
+                    </div>
+                    <p class="text-primary-200 mb-6 max-w-md">
+                        Democratizing ocean science through AI-powered conversational data analysis. Making complex oceanographic insights accessible to researchers worldwide.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-primary-200 hover:text-white scientific-transition">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-primary-200 hover:text-white scientific-transition">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-primary-200 hover:text-white scientific-transition">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001 12.017.001z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Platform Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Platform</h4>
+                    <ul class="space-y-2">
+                        <li><a href="platform_dashboard.html" class="text-primary-200 hover:text-white scientific-transition">Dashboard</a></li>
+                        <li><a href="ai_chat_interface.html" class="text-primary-200 hover:text-white scientific-transition">AI Chat</a></li>
+                        <li><a href="data_explorer.html" class="text-primary-200 hover:text-white scientific-transition">Data Explorer</a></li>
+                        <li><a href="visualization_studio.html" class="text-primary-200 hover:text-white scientific-transition">Visualizations</a></li>
+                        <li><a href="api_documentation.html" class="text-primary-200 hover:text-white scientific-transition">API Docs</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Resources</h4>
+                    <ul class="space-y-2">
+                        <li><a href="research_gallery.html" class="text-primary-200 hover:text-white scientific-transition">Research Gallery</a></li>
+                        <li><a href="data_catalog.html" class="text-primary-200 hover:text-white scientific-transition">Data Catalog</a></li>
+                        <li><a href="support_center.html" class="text-primary-200 hover:text-white scientific-transition">Support Center</a></li>
+                        <li><a href="about.html" class="text-primary-200 hover:text-white scientific-transition">About Us</a></li>
+                        <li><a href="javascript:void(0)" class="text-primary-200 hover:text-white scientific-transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="border-t border-primary-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-primary-200 text-sm">
+                    © 2025 OceanChat AI. All Rights Reserved.
+                </p>
+                <div class="flex items-center space-x-6 mt-4 md:mt-0">
+                    <span class="text-primary-200 text-sm">Powered by ARGO Global Ocean Data</span>
+                    <div class="flex items-center space-x-2">
+                        <div class="w-2 h-2 bg-success rounded-full"></div>
+                        <span class="text-primary-200 text-sm">All systems operational</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

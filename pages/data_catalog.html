@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data Catalog - OceanChat AI</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Foceanchat8015back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <nav class="bg-white/95 backdrop-blur-sm border-b border-primary-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-8 w-8 text-primary" viewBox="0 0 32 32" fill="currentColor">
+                            <path d="M16 2C8.268 2 2 8.268 2 16s6.268 14 14 14 14-6.268 14-14S23.732 2 16 2zm0 4c1.105 0 2 .895 2 2s-.895 2-2 2-2-.895-2-2 .895-2 2-2zm-6 8c1.105 0 2 .895 2 2s-.895 2-2 2-2-.895-2-2 .895-2 2-2zm12 0c1.105 0 2 .895 2 2s-.895 2-2 2-2-.895-2-2 .895-2 2-2zm-6 8c1.105 0 2 .895 2 2s-.895 2-2 2-2-.895-2-2 .895-2 2-2z"/>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <h1 class="text-xl font-bold text-primary">OceanChat AI</h1>
+                    </div>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="homepage.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm font-medium scientific-transition">Home</a>
+                        <a href="platform_dashboard.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm font-medium scientific-transition">Platform</a>
+                        <a href="ai_chat_interface.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm font-medium scientific-transition">AI Chat</a>
+                        <a href="data_explorer.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm font-medium scientific-transition">Data Explorer</a>
+                        <a href="visualization_studio.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm font-medium scientific-transition">Visualizations</a>
+                        <a href="research_gallery.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm font-medium scientific-transition">Research</a>
+                        <a href="api_documentation.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm font-medium scientific-transition">API</a>
+                        <a href="support_center.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm font-medium scientific-transition">Support</a>
+                        <a href="about.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm font-medium scientific-transition">About</a>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="platform_dashboard.html" class="text-primary hover:text-primary-800 px-3 py-2 rounded-md text-sm font-medium scientific-transition">Sign In</a>
+                    <a href="ai_chat_interface.html" class="bg-primary hover:bg-primary-800 text-white px-4 py-2 rounded-md text-sm font-medium scientific-transition">Try Demo</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button class="text-text-secondary hover:text-primary p-2">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative py-20 bg-surface overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-20 left-10 w-3 h-3 bg-accent rounded-full animate-pulse-soft"></div>
+            <div class="absolute top-40 right-20 w-2 h-2 bg-secondary-300 rounded-full animate-pulse-soft" style="animation-delay: 0.5s;"></div>
+            <div class="absolute bottom-40 left-20 w-4 h-4 bg-accent-300 rounded-full animate-pulse-soft" style="animation-delay: 1s;"></div>
+            <div class="absolute bottom-60 right-40 w-2 h-2 bg-secondary-200 rounded-full animate-pulse-soft" style="animation-delay: 1.5s;"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h1 class="text-5xl md:text-6xl font-bold text-primary mb-6">
+                    Ocean Data
+                    <span class="text-accent">Catalog</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-text-secondary max-w-4xl mx-auto leading-relaxed">
+                    Comprehensive inventory of oceanographic datasets with transparent quality metrics, coverage maps, and scientific provenance documentation.
+                </p>
+            </div>
+
+            <!-- Quick Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
+                <div class="bg-white rounded-xl p-6 shadow-medium text-center">
+                    <div class="text-3xl font-bold text-primary mb-2">847</div>
+                    <div class="text-sm text-text-secondary">Active Datasets</div>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-medium text-center">
+                    <div class="text-3xl font-bold text-secondary mb-2">3.2M</div>
+                    <div class="text-sm text-text-secondary">Data Points</div>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-medium text-center">
+                    <div class="text-3xl font-bold text-accent mb-2">99.7%</div>
+                    <div class="text-sm text-text-secondary">Quality Score</div>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-medium text-center">
+                    <div class="text-3xl font-bold text-success mb-2">Daily</div>
+                    <div class="text-sm text-text-secondary">Updates</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search and Filter Section -->
+    <section class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Advanced Search Interface -->
+            <div class="bg-surface rounded-xl p-8 shadow-medium mb-12">
+                <h2 class="text-2xl font-bold text-primary mb-6">Search & Filter Datasets</h2>
+                
+                <!-- Search Bar -->
+                <div class="mb-6">
+                    <div class="relative">
+                        <input type="text" placeholder="Search datasets by name, parameter, or region..." class="w-full pl-12 pr-4 py-4 border border-primary-200 rounded-lg focus:ring-2 focus:ring-secondary focus:border-secondary scientific-transition" />
+                        <svg class="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Filter Controls -->
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                    <!-- Parameter Type Filter -->
+                    <div>
+                        <label class="block text-sm font-medium text-text-primary mb-2">Parameter Type</label>
+                        <select class="w-full px-3 py-2 border border-primary-200 rounded-lg focus:ring-2 focus:ring-secondary focus:border-secondary scientific-transition">
+                            <option>All Parameters</option>
+                            <option>Temperature</option>
+                            <option>Salinity</option>
+                            <option>Pressure</option>
+                            <option>Oxygen</option>
+                            <option>pH</option>
+                            <option>Chlorophyll</option>
+                        </select>
+                    </div>
+
+                    <!-- Geographic Region Filter -->
+                    <div>
+                        <label class="block text-sm font-medium text-text-primary mb-2">Geographic Region</label>
+                        <select class="w-full px-3 py-2 border border-primary-200 rounded-lg focus:ring-2 focus:ring-secondary focus:border-secondary scientific-transition">
+                            <option>Global Coverage</option>
+                            <option>Atlantic Ocean</option>
+                            <option>Pacific Ocean</option>
+                            <option>Indian Ocean</option>
+                            <option>Arctic Ocean</option>
+                            <option>Southern Ocean</option>
+                            <option>Mediterranean Sea</option>
+                        </select>
+                    </div>
+
+                    <!-- Time Period Filter -->
+                    <div>
+                        <label class="block text-sm font-medium text-text-primary mb-2">Time Period</label>
+                        <select class="w-full px-3 py-2 border border-primary-200 rounded-lg focus:ring-2 focus:ring-secondary focus:border-secondary scientific-transition">
+                            <option>All Time</option>
+                            <option>Last 30 Days</option>
+                            <option>Last 6 Months</option>
+                            <option>Last Year</option>
+                            <option>Last 5 Years</option>
+                            <option>Historical (>5 years)</option>
+                        </select>
+                    </div>
+
+                    <!-- Data Quality Filter -->
+                    <div>
+                        <label class="block text-sm font-medium text-text-primary mb-2">Quality Standard</label>
+                        <select class="w-full px-3 py-2 border border-primary-200 rounded-lg focus:ring-2 focus:ring-secondary focus:border-secondary scientific-transition">
+                            <option>All Quality Levels</option>
+                            <option>Research Grade (A)</option>
+                            <option>Operational (B)</option>
+                            <option>Preliminary (C)</option>
+                            <option>Real-time</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Filter Actions -->
+                <div class="flex flex-wrap gap-4 mt-6">
+                    <button class="bg-primary hover:bg-primary-800 text-white px-6 py-2 rounded-lg scientific-transition">
+                        Apply Filters
+                    </button>
+                    <button class="bg-white hover:bg-surface text-primary border border-primary-200 px-6 py-2 rounded-lg scientific-transition">
+                        Reset Filters
+                    </button>
+                    <button class="bg-accent hover:bg-accent-700 text-white px-6 py-2 rounded-lg scientific-transition">
+                        Save Search
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coverage Maps Section -->
+    <section class="py-16 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-primary mb-4">Global Data Coverage</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Interactive maps showing spatial and temporal data availability across all oceanographic parameters.
+                </p>
+            </div>
+
+            <!-- Interactive Coverage Map -->
+            <div class="bg-white rounded-xl p-8 shadow-medium mb-12">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-xl font-semibold text-primary">ARGO Float Coverage - Global</h3>
+                    <div class="flex space-x-2">
+                        <button class="px-4 py-2 bg-primary text-white rounded-lg text-sm scientific-transition">Temperature</button>
+                        <button class="px-4 py-2 bg-surface text-text-secondary rounded-lg text-sm hover:bg-primary hover:text-white scientific-transition">Salinity</button>
+                        <button class="px-4 py-2 bg-surface text-text-secondary rounded-lg text-sm hover:bg-primary hover:text-white scientific-transition">Pressure</button>
+                    </div>
+                </div>
+
+                <!-- Map Container -->
+                <div class="aspect-video bg-primary-50 rounded-lg relative overflow-hidden mb-6">
+                    <img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Global Ocean Data Coverage Map" class="w-full h-full object-cover" onerror="this.src='https://images.pexels.com/photos/1001682/pexels-photo-1001682.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1'; this.onerror=null;" />
+                    
+                    <!-- Data Points Overlay -->
+                    <div class="absolute inset-0">
+                        <!-- High Density Areas -->
+                        <div class="absolute top-1/4 left-1/4 w-4 h-4 bg-success rounded-full animate-pulse-soft shadow-lg"></div>
+                        <div class="absolute top-1/3 right-1/3 w-3 h-3 bg-success rounded-full animate-pulse-soft shadow-lg" style="animation-delay: 0.3s;"></div>
+                        <div class="absolute bottom-1/3 left-1/2 w-5 h-5 bg-success rounded-full animate-pulse-soft shadow-lg" style="animation-delay: 0.6s;"></div>
+                        
+                        <!-- Medium Density Areas -->
+                        <div class="absolute top-1/2 right-1/4 w-3 h-3 bg-warning rounded-full animate-pulse-soft shadow-lg" style="animation-delay: 0.9s;"></div>
+                        <div class="absolute bottom-1/4 left-1/3 w-2 h-2 bg-warning rounded-full animate-pulse-soft shadow-lg" style="animation-delay: 1.2s;"></div>
+                        
+                        <!-- Low Density Areas -->
+                        <div class="absolute top-1/6 right-1/6 w-2 h-2 bg-accent rounded-full animate-pulse-soft shadow-lg" style="animation-delay: 1.5s;"></div>
+                    </div>
+
+                    <!-- Map Legend -->
+                    <div class="absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm rounded-lg p-4 shadow-soft">
+                        <div class="text-sm font-medium text-primary mb-2">Data Density</div>
+                        <div class="space-y-1">
+                            <div class="flex items-center space-x-2">
+                                <div class="w-3 h-3 bg-success rounded-full"></div>
+                                <span class="text-xs text-text-secondary">High (>100 profiles/month)</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <div class="w-3 h-3 bg-warning rounded-full"></div>
+                                <span class="text-xs text-text-secondary">Medium (10-100 profiles/month)</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <div class="w-3 h-3 bg-accent rounded-full"></div>
+                                <span class="text-xs text-text-secondary">Low (<10 profiles/month)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map Controls -->
+                    <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm rounded-lg p-2 shadow-soft">
+                        <button class="p-2 text-primary hover:bg-primary-50 rounded scientific-transition">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                            </svg>
+                        </button>
+                        <button class="p-2 text-primary hover:bg-primary-50 rounded scientific-transition">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Coverage Statistics -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-primary mb-1">3,847</div>
+                        <div class="text-sm text-text-secondary">Active Floats</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-secondary mb-1">89%</div>
+                        <div class="text-sm text-text-secondary">Ocean Coverage</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-accent mb-1">2.1M</div>
+                        <div class="text-sm text-text-secondary">Monthly Profiles</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-success mb-1">15 min</div>
+                        <div class="text-sm text-text-secondary">Update Frequency</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dataset Inventory Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-primary mb-4">Dataset Inventory</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Browse our comprehensive collection of oceanographic datasets with detailed metadata and quality assessments.
+                </p>
+            </div>
+
+            <!-- Dataset Categories -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <!-- ARGO Float Data -->
+                <div class="bg-surface rounded-xl p-8 shadow-medium hover:shadow-large scientific-transition">
+                    <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-4">ARGO Float Network</h3>
+                    <p class="text-text-secondary mb-4">
+                        Global array of autonomous profiling floats measuring temperature, salinity, and pressure from surface to 2000m depth.
+                    </p>
+                    <div class="space-y-2 mb-6">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Active Floats:</span>
+                            <span class="font-medium text-primary">3,847</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Coverage:</span>
+                            <span class="font-medium text-primary">Global</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Update Frequency:</span>
+                            <span class="font-medium text-primary">10 days</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Quality Grade:</span>
+                            <span class="status-success">Research A</span>
+                        </div>
+                    </div>
+                    <a href="data_explorer.html" class="inline-flex items-center text-primary hover:text-primary-800 font-medium scientific-transition">
+                        Explore Dataset
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Satellite Observations -->
+                <div class="bg-surface rounded-xl p-8 shadow-medium hover:shadow-large scientific-transition">
+                    <div class="w-12 h-12 bg-secondary-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16l2.879-2.879m0 0a3 3 0 104.243-4.242 3 3 0 00-4.243 4.242zM21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-4">Satellite Observations</h3>
+                    <p class="text-text-secondary mb-4">
+                        Multi-mission satellite data including sea surface temperature, chlorophyll, and altimetry measurements.
+                    </p>
+                    <div class="space-y-2 mb-6">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Missions:</span>
+                            <span class="font-medium text-primary">12 Active</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Resolution:</span>
+                            <span class="font-medium text-primary">1-25 km</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Update Frequency:</span>
+                            <span class="font-medium text-primary">Daily</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Quality Grade:</span>
+                            <span class="status-success">Research A</span>
+                        </div>
+                    </div>
+                    <a href="data_explorer.html" class="inline-flex items-center text-primary hover:text-primary-800 font-medium scientific-transition">
+                        Explore Dataset
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Research Datasets -->
+                <div class="bg-surface rounded-xl p-8 shadow-medium hover:shadow-large scientific-transition">
+                    <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-4">Research Collections</h3>
+                    <p class="text-text-secondary mb-4">
+                        Curated datasets from research expeditions, moorings, and specialized oceanographic studies.
+                    </p>
+                    <div class="space-y-2 mb-6">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Collections:</span>
+                            <span class="font-medium text-primary">247</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Institutions:</span>
+                            <span class="font-medium text-primary">45</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Time Range:</span>
+                            <span class="font-medium text-primary">1950-2025</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Quality Grade:</span>
+                            <span class="status-warning">Mixed A-C</span>
+                        </div>
+                    </div>
+                    <a href="data_explorer.html" class="inline-flex items-center text-primary hover:text-primary-800 font-medium scientific-transition">
+                        Explore Dataset
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Featured Datasets Table -->
+            <div class="bg-surface rounded-xl p-8 shadow-medium">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-2xl font-semibold text-primary">Featured Datasets</h3>
+                    <div class="flex space-x-2">
+                        <button class="px-4 py-2 bg-white text-text-secondary border border-primary-200 rounded-lg text-sm hover:bg-primary hover:text-white scientific-transition">
+                            Export List
+                        </button>
+                        <button class="px-4 py-2 bg-primary text-white rounded-lg text-sm hover:bg-primary-800 scientific-transition">
+                            View All
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dataset Table -->
+                <div class="overflow-x-auto">
+                    <table class="w-full">
+                        <thead>
+                            <tr class="border-b border-primary-200">
+                                <th class="text-left py-3 px-4 font-medium text-text-primary">Dataset Name</th>
+                                <th class="text-left py-3 px-4 font-medium text-text-primary">Parameters</th>
+                                <th class="text-left py-3 px-4 font-medium text-text-primary">Coverage</th>
+                                <th class="text-left py-3 px-4 font-medium text-text-primary">Quality</th>
+                                <th class="text-left py-3 px-4 font-medium text-text-primary">Last Update</th>
+                                <th class="text-left py-3 px-4 font-medium text-text-primary">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-primary-100">
+                            <tr class="hover:bg-white scientific-transition">
+                                <td class="py-4 px-4">
+                                    <div>
+                                        <div class="font-medium text-primary">ARGO Global Temperature</div>
+                                        <div class="text-sm text-text-secondary">Core ARGO temperature profiles</div>
+                                    </div>
+                                </td>
+                                <td class="py-4 px-4">
+                                    <div class="flex flex-wrap gap-1">
+                                        <span class="px-2 py-1 bg-primary-100 text-primary text-xs rounded">Temperature</span>
+                                        <span class="px-2 py-1 bg-primary-100 text-primary text-xs rounded">Pressure</span>
+                                    </div>
+                                </td>
+                                <td class="py-4 px-4">
+                                    <div class="text-sm">
+                                        <div class="font-medium">Global Ocean</div>
+                                        <div class="text-text-secondary">0-2000m depth</div>
+                                    </div>
+                                </td>
+                                <td class="py-4 px-4">
+                                    <span class="status-success">Research A</span>
+                                </td>
+                                <td class="py-4 px-4">
+                                    <div class="text-sm">
+                                        <div class="font-medium">2025-09-29</div>
+                                        <div class="text-text-secondary">16:15 UTC</div>
+                                    </div>
+                                </td>
+                                <td class="py-4 px-4">
+                                    <div class="flex space-x-2">
+                                        <button class="text-primary hover:text-primary-800 scientific-transition">
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                            </svg>
+                                        </button>
+                                        <button class="text-secondary hover:text-secondary-800 scientific-transition">
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+
+                            <tr class="hover:bg-white scientific-transition">
+                                <td class="py-4 px-4">
+                                    <div>
+                                        <div class="font-medium text-primary">MODIS Sea Surface Temperature</div>
+                                        <div class="text-sm text-text-secondary">Daily global SST from MODIS Aqua</div>
+                                    </div>
+                                </td>
+                                <td class="py-4 px-4">
+                                    <div class="flex flex-wrap gap-1">
+                                        <span class="px-2 py-1 bg-secondary-100 text-secondary text-xs rounded">SST</span>
+                                        <span class="px-2 py-1 bg-secondary-100 text-secondary text-xs rounded">Quality Flags</span>
+                                    </div>
+                                </td>
+                                <td class="py-4 px-4">
+                                    <div class="text-sm">
+                                        <div class="font-medium">Global Ocean</div>
+                                        <div class="text-text-secondary">4km resolution</div>
+                                    </div>
+                                </td>
+                                <td class="py-4 px-4">
+                                    <span class="status-success">Research A</span>
+                                </td>
+                                <td class="py-4 px-4">
+                                    <div class="text-sm">
+                                        <div class="font-medium">2025-09-29</div>
+                                        <div class="text-text-secondary">12:30 UTC</div>
+                                    </div>
+                                </td>
+                                <td class="py-4 px-4">
+                                    <div class="flex space-x-2">
+                                        <button class="text-primary hover:text-primary-800 scientific-transition">
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                            </svg>
+                                        </button>
+                                        <button class="text-secondary hover:text-secondary-800 scientific-transition">
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+
+                            <tr class="hover:bg-white scientific-transition">
+                                <td class="py-4 px-4">
+                                    <div>
+                                        <div class="font-medium text-primary">Gulf Stream Analysis Collection</div>
+                                        <div class="text-sm text-text-secondary">Multi-year Gulf Stream research data</div>
+                                    </div>
+                                </td>
+                                <td class="py-4 px-4">
+                                    <div class="flex flex-wrap gap-1">
+                                        <span class="px-2 py-1 bg-accent-100 text-accent text-xs rounded">Temperature</span>
+                                        <span class="px-2 py-1 bg-accent-100 text-accent text-xs rounded">Salinity</span>
+                                        <span class="px-2 py-1 bg-accent-100 text-accent text-xs rounded">Velocity</span>
+                                    </div>
+                                </td>
+                                <td class="py-4 px-4">
+                                    <div class="text-sm">
+                                        <div class="font-medium">North Atlantic</div>
+                                        <div class="text-text-secondary">35-45°N, 75-50°W</div>
+                                    </div>
+                                </td>
+                                <td class="py-4 px-4">
+                                    <span class="status-warning">Operational B</span>
+                                </td>
+                                <td class="py-4 px-4">
+                                    <div class="text-sm">
+                                        <div class="font-medium">2025-09-28</div>
+                                        <div class="text-text-secondary">09:45 UTC</div>
+                                    </div>
+                                </td>
+                                <td class="py-4 px-4">
+                                    <div class="flex space-x-2">
+                                        <button class="text-primary hover:text-primary-800 scientific-transition">
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                            </svg>
+                                        </button>
+                                        <button class="text-secondary hover:text-secondary-800 scientific-transition">
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Quality Metrics Section -->
+    <section class="py-16 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-primary mb-4">Data Quality Assurance</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Transparent quality metrics and validation processes ensure scientific accuracy and reliability.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Quality Standards -->
+                <div class="bg-white rounded-xl p-8 shadow-medium">
+                    <h3 class="text-2xl font-semibold text-primary mb-6">Quality Standards</h3>
+                    
+                    <div class="space-y-6">
+                        <!-- Research Grade A -->
+                        <div class="border border-success-200 rounded-lg p-4 bg-success-50">
+                            <div class="flex items-center justify-between mb-2">
+                                <h4 class="font-semibold text-success-800">Research Grade A</h4>
+                                <span class="status-success">847 datasets</span>
+                            </div>
+                            <p class="text-sm text-success-700 mb-3">
+                                Peer-reviewed, fully calibrated data with comprehensive quality control and uncertainty estimates.
+                            </p>
+                            <div class="grid grid-cols-2 gap-4 text-sm">
+                                <div>
+                                    <span class="text-success-600">Calibration:</span>
+                                    <span class="font-medium text-success-800 ml-1">Full</span>
+                                </div>
+                                <div>
+                                    <span class="text-success-600">Validation:</span>
+                                    <span class="font-medium text-success-800 ml-1">Peer Review</span>
+                                </div>
+                                <div>
+                                    <span class="text-success-600">Uncertainty:</span>
+                                    <span class="font-medium text-success-800 ml-1">Quantified</span>
+                                </div>
+                                <div>
+                                    <span class="text-success-600">Latency:</span>
+                                    <span class="font-medium text-success-800 ml-1">6-12 months</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Operational Grade B -->
+                        <div class="border border-warning-200 rounded-lg p-4 bg-warning-50">
+                            <div class="flex items-center justify-between mb-2">
+                                <h4 class="font-semibold text-warning-800">Operational Grade B</h4>
+                                <span class="status-warning">234 datasets</span>
+                            </div>
+                            <p class="text-sm text-warning-700 mb-3">
+                                Automated quality control with standard calibration procedures, suitable for operational use.
+                            </p>
+                            <div class="grid grid-cols-2 gap-4 text-sm">
+                                <div>
+                                    <span class="text-warning-600">Calibration:</span>
+                                    <span class="font-medium text-warning-800 ml-1">Standard</span>
+                                </div>
+                                <div>
+                                    <span class="text-warning-600">Validation:</span>
+                                    <span class="font-medium text-warning-800 ml-1">Automated</span>
+                                </div>
+                                <div>
+                                    <span class="text-warning-600">Uncertainty:</span>
+                                    <span class="font-medium text-warning-800 ml-1">Estimated</span>
+                                </div>
+                                <div>
+                                    <span class="text-warning-600">Latency:</span>
+                                    <span class="font-medium text-warning-800 ml-1">1-6 months</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Preliminary Grade C -->
+                        <div class="border border-primary-200 rounded-lg p-4 bg-primary-50">
+                            <div class="flex items-center justify-between mb-2">
+                                <h4 class="font-semibold text-primary-800">Preliminary Grade C</h4>
+                                <span class="px-2 py-1 bg-primary-100 text-primary text-xs rounded font-medium">89 datasets</span>
+                            </div>
+                            <p class="text-sm text-primary-700 mb-3">
+                                Basic quality checks applied, preliminary calibration, suitable for trend analysis.
+                            </p>
+                            <div class="grid grid-cols-2 gap-4 text-sm">
+                                <div>
+                                    <span class="text-primary-600">Calibration:</span>
+                                    <span class="font-medium text-primary-800 ml-1">Basic</span>
+                                </div>
+                                <div>
+                                    <span class="text-primary-600">Validation:</span>
+                                    <span class="font-medium text-primary-800 ml-1">Basic QC</span>
+                                </div>
+                                <div>
+                                    <span class="text-primary-600">Uncertainty:</span>
+                                    <span class="font-medium text-primary-800 ml-1">Approximate</span>
+                                </div>
+                                <div>
+                                    <span class="text-primary-600">Latency:</span>
+                                    <span class="font-medium text-primary-800 ml-1">Days-weeks</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quality Metrics Dashboard -->
+                <div class="bg-white rounded-xl p-8 shadow-medium">
+                    <h3 class="text-2xl font-semibold text-primary mb-6">Quality Metrics Dashboard</h3>
+                    
+                    <!-- Overall Quality Score -->
+                    <div class="mb-8">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-text-secondary">Overall Quality Score</span>
+                            <span class="text-2xl font-bold text-success">99.7%</span>
+                        </div>
+                        <div class="w-full bg-primary-100 rounded-full h-3">
+                            <div class="bg-success h-3 rounded-full" style="width: 99.7%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Quality Metrics -->
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-between py-3 border-b border-primary-100">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-success rounded-full"></div>
+                                <span class="text-text-primary">Data Completeness</span>
+                            </div>
+                            <span class="font-semibold text-primary">98.4%</span>
+                        </div>
+
+                        <div class="flex items-center justify-between py-3 border-b border-primary-100">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-success rounded-full"></div>
+                                <span class="text-text-primary">Calibration Status</span>
+                            </div>
+                            <span class="font-semibold text-primary">99.9%</span>
+                        </div>
+
+                        <div class="flex items-center justify-between py-3 border-b border-primary-100">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-warning rounded-full"></div>
+                                <span class="text-text-primary">Validation Coverage</span>
+                            </div>
+                            <span class="font-semibold text-primary">94.2%</span>
+                        </div>
+
+                        <div class="flex items-center justify-between py-3 border-b border-primary-100">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-success rounded-full"></div>
+                                <span class="text-text-primary">Update Frequency</span>
+                            </div>
+                            <span class="font-semibold text-primary">100%</span>
+                        </div>
+
+                        <div class="flex items-center justify-between py-3">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-3 h-3 bg-success rounded-full"></div>
+                                <span class="text-text-primary">Format Compliance</span>
+                            </div>
+                            <span class="font-semibold text-primary">100%</span>
+                        </div>
+                    </div>
+
+                    <!-- Quality Alerts -->
+                    <div class="mt-8 p-4 bg-accent-50 border border-accent-200 rounded-lg">
+                        <div class="flex items-center space-x-2 mb-2">
+                            <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <h4 class="font-semibold text-accent-800">Quality Notifications</h4>
+                        </div>
+                        <p class="text-sm text-accent-700">
+                            3 datasets pending validation review. Estimated completion: 2 days.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Integration & Access Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-primary mb-4">Data Access & Integration</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Multiple access methods and integration options to fit your research workflow and technical requirements.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- API Access -->
+                <div class="bg-surface rounded-xl p-8 shadow-medium hover:shadow-large scientific-transition">
+                    <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-4">RESTful API</h3>
+                    <p class="text-text-secondary mb-6">
+                        Programmatic access to all datasets with flexible query parameters and multiple output formats.
+                    </p>
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span class="text-sm text-text-secondary">JSON, NetCDF, CSV formats</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span class="text-sm text-text-secondary">Rate limiting & authentication</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span class="text-sm text-text-secondary">Real-time data streams</span>
+                        </div>
+                    </div>
+                    <a href="api_documentation.html" class="inline-flex items-center text-primary hover:text-primary-800 font-medium scientific-transition">
+                        View API Documentation
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Direct Download -->
+                <div class="bg-surface rounded-xl p-8 shadow-medium hover:shadow-large scientific-transition">
+                    <div class="w-12 h-12 bg-secondary-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-4">Direct Download</h3>
+                    <p class="text-text-secondary mb-6">
+                        Download complete datasets or filtered subsets directly through the web interface with preview capabilities.
+                    </p>
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span class="text-sm text-text-secondary">Bulk download capabilities</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span class="text-sm text-text-secondary">Resume interrupted downloads</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span class="text-sm text-text-secondary">Metadata included</span>
+                        </div>
+                    </div>
+                    <a href="data_explorer.html" class="inline-flex items-center text-primary hover:text-primary-800 font-medium scientific-transition">
+                        Browse & Download
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Platform Integration -->
+                <div class="bg-surface rounded-xl p-8 shadow-medium hover:shadow-large scientific-transition">
+                    <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-4">Platform Integration</h3>
+                    <p class="text-text-secondary mb-6">
+                        Seamless integration with analysis tools, visualization studio, and AI chat interface for comprehensive workflows.
+                    </p>
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span class="text-sm text-text-secondary">One-click analysis launch</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span class="text-sm text-text-secondary">Automatic visualization</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span class="text-sm text-text-secondary">AI-powered insights</span>
+                        </div>
+                    </div>
+                    <a href="platform_dashboard.html" class="inline-flex items-center text-primary hover:text-primary-800 font-medium scientific-transition">
+                        Explore Platform
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-6">Start Exploring Ocean Data Today</h2>
+            <p class="text-xl text-primary-100 mb-8 max-w-3xl mx-auto">
+                Access comprehensive oceanographic datasets with transparent quality metrics and seamless integration capabilities.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="data_explorer.html" class="bg-accent hover:bg-accent-700 text-white px-8 py-4 rounded-lg text-lg font-semibold scientific-transition shadow-large">
+                    Browse Data Explorer
+                </a>
+                <a href="api_documentation.html" class="bg-white/20 hover:bg-white/30 text-white border border-white/30 px-8 py-4 rounded-lg text-lg font-semibold scientific-transition backdrop-blur-sm">
+                    API Documentation
+                </a>
+                <a href="platform_dashboard.html" class="text-primary-100 hover:text-white px-4 py-2 text-lg font-medium scientific-transition">
+                    Platform Access →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <svg class="h-8 w-8 text-accent mr-3" viewBox="0 0 32 32" fill="currentColor">
+                            <path d="M16 2C8.268 2 2 8.268 2 16s6.268 14 14 14 14-6.268 14-14S23.732 2 16 2zm0 4c1.105 0 2 .895 2 2s-.895 2-2 2-2-.895-2-2 .895-2 2-2zm-6 8c1.105 0 2 .895 2 2s-.895 2-2 2-2-.895-2-2 .895-2 2-2zm12 0c1.105 0 2 .895 2 2s-.895 2-2 2-2-.895-2-2 .895-2 2-2zm-6 8c1.105 0 2 .895 2 2s-.895 2-2 2-2-.895-2-2 .895-2 2-2z"/>
+                        </svg>
+                        <h3 class="text-xl font-bold">OceanChat AI</h3>
+                    </div>
+                    <p class="text-primary-200 mb-6 max-w-md">
+                        Democratizing ocean science through AI-powered conversational data analysis. Making complex oceanographic insights accessible to researchers worldwide.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-primary-200 hover:text-white scientific-transition">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-primary-200 hover:text-white scientific-transition">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-primary-200 hover:text-white scientific-transition">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001 12.017.001z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Platform Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Platform</h4>
+                    <ul class="space-y-2">
+                        <li><a href="platform_dashboard.html" class="text-primary-200 hover:text-white scientific-transition">Dashboard</a></li>
+                        <li><a href="ai_chat_interface.html" class="text-primary-200 hover:text-white scientific-transition">AI Chat</a></li>
+                        <li><a href="data_explorer.html" class="text-primary-200 hover:text-white scientific-transition">Data Explorer</a></li>
+                        <li><a href="visualization_studio.html" class="text-primary-200 hover:text-white scientific-transition">Visualizations</a></li>
+                        <li><a href="api_documentation.html" class="text-primary-200 hover:text-white scientific-transition">API Docs</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Resources</h4>
+                    <ul class="space-y-2">
+                        <li><a href="research_gallery.html" class="text-primary-200 hover:text-white scientific-transition">Research Gallery</a></li>
+                        <li><a href="data_catalog.html" class="text-primary-200 hover:text-white scientific-transition">Data Catalog</a></li>
+                        <li><a href="support_center.html" class="text-primary-200 hover:text-white scientific-transition">Support Center</a></li>
+                        <li><a href="about.html" class="text-primary-200 hover:text-white scientific-transition">About Us</a></li>
+                        <li><a href="javascript:void(0)" class="text-primary-200 hover:text-white scientific-transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="border-t border-primary-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-primary-200 text-sm">
+                    © 2025 OceanChat AI. All Rights Reserved.
+                </p>
+                <div class="flex items-center space-x-6 mt-4 md:mt-0">
+                    <span class="text-primary-200 text-sm">Powered by ARGO Global Ocean Data</span>
+                    <div class="flex items-center space-x-2">
+                        <div class="w-2 h-2 bg-success rounded-full"></div>
+                        <span class="text-primary-200 text-sm">All systems operational</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
