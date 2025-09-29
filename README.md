@@ -88,8 +88,8 @@ FloatChatMvp
 │  ├─ main.css
 │  └─ tailwind.css
 ├─ index.html
-├─ package-lock.jason
-├─ package.jason
+├─ package-lock.json
+├─ package.json
 ├─ pages
 │  ├─ about.html
 │  ├─ ai_chat_interface.html

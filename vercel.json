@@ -1,0 +1,14 @@
+{
+  "rewrites": [
+    { "source": "/about", "destination": "/pages/about.html" },
+    { "source": "/ai_chat_interface", "destination": "/pages/ai_chat_interface.html" },
+    { "source": "/api_documentation", "destination": "/pages/api_documentation.html" },
+    { "source": "/data_catalog", "destination": "/pages/data_catalog.html" },
+    { "source": "/data_explorer", "destination": "/pages/data_explorer.html" },
+    { "source": "/homepage", "destination": "/pages/homepage.html" },
+    { "source": "/platform_dashboard", "destination": "/pages/platform_dashboard.html" },
+    { "source": "/research_gallery", "destination": "/pages/research_gallery.html" },
+    { "source": "/support_center", "destination": "/pages/support_center.html" },
+    { "source": "/visualization_studio", "destination": "/pages/visualization_studio.html" }
+  ]
+}
